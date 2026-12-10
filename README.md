@@ -20,6 +20,6 @@
 - 工作风格：开源、框架性、可落地、可复现、可扩展
 
 ## 重点工作
-
+- **EDA Agent harness**：开源EDA受控自动参数优化智能体：https://github.com/openecos-projects/ecos-studio/ecos/agent
 - **AiEDA**：开源 AI 辅助 EDA 工具库：https://github.com/OSCC-Project/AiEDA
 - **iEDA**：开源物理设计工具链：https://github.com/OSCC-Project/iEDA
