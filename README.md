@@ -1,7 +1,7 @@
 # Hi there, I'm Yihang Qiu (邱奕杭)
 
 <p>
-  中国科学院大学计算机应用技术博士生，研究聚焦 <strong>AI for EDA</strong>，重点关注芯片<strong>物理设计</strong>阶段的算法、分析方法与系统落地。
+  中国科学院大学计算机应用技术博士生，研究聚焦 <strong>AI for EDA</strong> & <strong>Agentic AI for EDA</strong>，重点关注芯片<strong>物理设计</strong>阶段的算法、分析方法与系统落地。
 </p>
 
 <p>
@@ -20,6 +20,6 @@
 - 工作风格：开源、框架性、可落地、可复现、可扩展
 
 ## 重点工作
-- **EDA Agent harness**：开源EDA受控自动参数优化智能体：https://github.com/openecos-projects/ecos-studio/ecos/agent
+- **EDA Agent harness**：开源EDA受控自动参数优化智能体：https://github.com/openecos-projects/ecos-studio
 - **AiEDA**：开源 AI 辅助 EDA 工具库：https://github.com/OSCC-Project/AiEDA
 - **iEDA**：开源物理设计工具链：https://github.com/OSCC-Project/iEDA
